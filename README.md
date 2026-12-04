@@ -50,7 +50,7 @@ This COPR repo is for personal and work use. Please go ahead and use this copr r
 
 ![eza status](https://copr.fedorainfracloud.org/coprs/relativesure/all-packages/package/eza/status_image/last_build.png)
 
-### [fastly](fastly.spec) v17.2.0
+### [fastly](fastly.spec) v17.3.0
 
 [Upstream](https://github.com/fastly/cli)
 
@@ -158,7 +158,7 @@ This COPR repo is for personal and work use. Please go ahead and use this copr r
 
 ![lucky-commit status](https://copr.fedorainfracloud.org/coprs/relativesure/all-packages/package/lucky-commit/status_image/last_build.png)
 
-### [mise](mise.spec) v2026.12.2
+### [mise](mise.spec) v2026.12.3
 
 [Upstream](https://github.com/jdx/mise)
 
