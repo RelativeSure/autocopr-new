@@ -110,7 +110,7 @@ This COPR repo is for personal and work use. Please go ahead and use this copr r
 
 ![kubeswitch status](https://copr.fedorainfracloud.org/coprs/relativesure/all-packages/package/kubeswitch/status_image/last_build.png)
 
-### [kubie](kubie.spec) v0.28.0
+### [kubie](kubie.spec) v0.28.1
 
 [Upstream](https://github.com/sbstp/kubie)
 
