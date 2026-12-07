@@ -98,7 +98,7 @@ This COPR repo is for personal and work use. Please go ahead and use this copr r
 
 ![jj status](https://copr.fedorainfracloud.org/coprs/relativesure/all-packages/package/jj/status_image/last_build.png)
 
-### [k9s](k9s.spec) v0.51.0
+### [k9s](k9s.spec) v0.60.0
 
 [Upstream](https://github.com/derailed/k9s)
 
@@ -158,7 +158,7 @@ This COPR repo is for personal and work use. Please go ahead and use this copr r
 
 ![lucky-commit status](https://copr.fedorainfracloud.org/coprs/relativesure/all-packages/package/lucky-commit/status_image/last_build.png)
 
-### [mise](mise.spec) v2026.12.3
+### [mise](mise.spec) v2026.12.4
 
 [Upstream](https://github.com/jdx/mise)
 
@@ -176,7 +176,7 @@ This COPR repo is for personal and work use. Please go ahead and use this copr r
 
 ![nvm status](https://copr.fedorainfracloud.org/coprs/relativesure/all-packages/package/nvm/status_image/last_build.png)
 
-### [starship](starship.spec) v1.27.0
+### [starship](starship.spec) v1.28.0
 
 [Upstream](https://github.com/starship/starship)
 
@@ -188,7 +188,7 @@ This COPR repo is for personal and work use. Please go ahead and use this copr r
 
 ![superfile status](https://copr.fedorainfracloud.org/coprs/relativesure/all-packages/package/superfile/status_image/last_build.png)
 
-### [topgrade](topgrade.spec) v17.17.0
+### [topgrade](topgrade.spec) v18.0.0
 
 [Upstream](https://github.com/topgrade-rs/topgrade)
 
