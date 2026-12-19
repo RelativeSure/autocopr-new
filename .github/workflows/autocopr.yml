@@ -16,9 +16,9 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
 
-      - uses: aidandenlinger/autocopr@v1
+      - uses: aidandenlinger/autocopr@3b166557464d45700ab4ac4af595de261645db11 # v1
         with:
           mode: "push"
           ignore: |
